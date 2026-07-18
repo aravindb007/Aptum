@@ -1,0 +1,135 @@
+Build an MCP server called "LaptopFit" that helps engineering students choose or evaluate laptops based on their university curriculum, branch, academic year, and budget.
+
+Overview:
+LaptopFit should dynamically research publicly available university curriculum information and recommend laptops that match the software and computing requirements students will encounter throughout their degree.
+
+Resources:
+
+1. curriculum_researcher
+- A resource that retrieves and analyzes publicly available curriculum information from university websites or other official sources.
+- Input:
+  - University Name
+  - Engineering Branch
+  - Academic Year
+- Extract:
+  - Subjects
+  - Labs
+  - Software used
+  - Programming languages
+  - CAD/Simulation tools
+  - AI/ML requirements
+  - Embedded systems
+  - Robotics tools
+  - Project workload
+- Convert the extracted information into estimated hardware requirements including:
+  - CPU intensity
+  - GPU intensity
+  - RAM requirement
+  - Storage requirement
+
+2. laptop_specs_db
+- A searchable laptop catalog containing:
+  - Brand
+  - Model
+  - CPU
+  - GPU
+  - RAM
+  - Storage
+  - Display
+  - Battery
+  - Weight
+  - Price
+  - Release Year
+  - Image URL
+
+Tools:
+
+1. recommend_laptop(
+    university: string,
+    branch: string,
+    year: number,
+    budget: number
+)
+
+Process:
+- Research the selected university curriculum online.
+- Determine the student's expected computing workload.
+- Match hardware requirements against available laptops.
+- Return the best 3–5 laptop recommendations.
+
+Each recommendation should include:
+- Laptop name
+- Price
+- Performance score
+- Value-for-money score
+- Expected usability until graduation
+- Why it is recommended
+- Which future subjects/software it supports
+- Advantages
+- Limitations
+
+2. evaluate_laptop(
+    university: string,
+    branch: string,
+    current_year: number,
+    cpu: string,
+    ram_gb: number,
+    gpu: string,
+    storage_gb: number
+)
+
+Process:
+- Research the remaining curriculum online.
+- Compare the student's current laptop against future course requirements.
+- Predict how many years the laptop will remain suitable.
+
+Return:
+- Overall suitability score
+- Estimated remaining lifespan
+- Courses likely to be demanding
+- Recommended upgrades
+- Whether replacement is necessary
+
+3. compare_laptops(
+    laptop_1: string,
+    laptop_2: string
+)
+
+Return a structured comparison including:
+- CPU
+- GPU
+- RAM
+- Battery
+- Display
+- Upgradeability
+- CAD suitability
+- AI/ML suitability
+- Robotics suitability
+- Programming suitability
+- Overall winner
+
+Prompts:
+
+1. laptop_advice_for_student
+
+Generate beginner-friendly advice explaining:
+- Which specifications matter
+- Why those specifications matter for the selected curriculum
+- Common mistakes students make when buying laptops
+- Recommended budget ranges
+- How to balance performance, battery life, and portability
+
+Widgets:
+
+1. Laptop Recommendation Cards
+2. Laptop Comparison Table
+3. Hardware Requirement Summary
+4. Curriculum Analysis Summary
+5. Upgrade Timeline
+
+Requirements:
+
+- Research curriculum information dynamically from publicly available university sources whenever possible.
+- If online curriculum data is unavailable, gracefully fall back to general engineering curriculum knowledge and clearly indicate that the recommendation is based on standard engineering workloads.
+- Return structured JSON responses suitable for rendering in cards, tables, and dashboards.
+- Explain every recommendation using curriculum-based reasoning rather than only comparing hardware specifications.

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "iit-delhi-cse",
+    "university": "IIT Delhi",
+    "branch": "Computer Science Engineering",
+    "subjects": [
+      "Data Structures",
+      "Algorithms",
+      "Database Management Systems",
+      "Operating Systems",
+      "Computer Networks",
+      "Machine Learning",
+      "Artificial Intelligence",
+      "Web Development",
+      "Software Engineering",
+      "Compiler Design"
+    ],
+    "software_tools": [
+      "Python",
+      "Java",
+      "C++",
+      "SQL",
+      "Git",
+      "Docker",
+      "Kubernetes",
+      "TensorFlow",
+      "PyTorch",
+      "VS Code"
+    ],
+    "hardware_requirements": {
+      "cpu_intensity": "high",
+      "gpu_intensity": "high",
+      "ram_gb": 16,
+      "storage_gb": 512
+    },
+    "workload_summary": "Heavy programming, ML model training, large dataset processing"
+  },
+  {
+    "id": "iit-delhi-mechanical",
+    "university": "IIT Delhi",
+    "branch": "Mechanical Engineering",
+    "subjects": [
+      "Thermodynamics",
+      "Fluid Mechanics",
+      "Mechanics of Materials",
+      "Machine Design",
+      "CAD and Modeling",
+      "Finite Element Analysis",
+      "Robotics",
+      "Control Systems",
+      "Manufacturing Processes",
+      "Vibrations"
+    ],
+    "software_tools": [
+      "CATIA",
+      "ANSYS",
+      "MATLAB",
+      "Solidworks",
+      "AutoCAD",
+      "Python",
+      "ROS",
+      "Simulink",
+      "COMSOL",
+      "Abaqus"
+    ],
+    "hardware_requirements": {
+      "cpu_intensity": "high",
+      "gpu_intensity": "medium",
+      "ram_gb": 16,
+      "storage_gb": 512
+    },
+    "workload_summary": "CAD modeling, FEA simulations, MATLAB computations, 3D rendering"
+  },
+  {
+    "id": "iit-delhi-electrical",
+    "university": "IIT Delhi",
+    "branch": "Electrical Engineering",
+    "subjects": [
+      "Circuit Analysis",
+      "Electromagnetics",
+      "Power Systems",
+      "Digital Electronics",
+      "Microprocessors",
+      "Signal Processing",
+      "Control Systems",
+      "Power Electronics",
+      "Embedded Systems",
+      "VLSI Design"
+    ],
+    "software_tools": [
+      "SPICE",
+      "MATLAB",
+      "Simulink",
+      "Cadence",
+      "Verilog",
+      "VHDL",
+      "Python",
+      "LTspice",
+      "Xilinx ISE",
+      "Multisim"
+    ],
+    "hardware_requirements": {
+      "cpu_intensity": "medium",
+      "gpu_intensity": "low",
+      "ram_gb": 8,
+      "storage_gb": 256
+    },
+    "workload_summary": "Circuit simulations, VLSI design, embedded programming"
+  },
+  {
+    "id": "iit-bombay-cse",
+    "university": "IIT Bombay",
+    "branch": "Computer Science Engineering",
+    "subjects": [
+      "Data Structures",
+      "Algorithms",
+      "Database Systems",
+      "Operating Systems",
+      "Networks",
+      "AI and ML",
+      "Cloud Computing",
+      "Cybersecurity",
+      "Distributed Systems",
+      "Computer Vision"
+    ],
+    "software_tools": [
+      "Python",
+      "Java",
+      "C++",
+      "Go",
+      "Rust",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "TensorFlow",
+      "OpenCV"
+    ],
+    "hardware_requirements": {
+      "cpu_intensity": "high",
+      "gpu_intensity": "high",
+      "ram_gb": 16,
+      "storage_gb": 512
+    },
+    "workload_summary": "Cloud development, ML training, distributed computing projects"
+  },
+  {
+    "id": "iit-madras-civil",
+    "university": "IIT Madras",
+    "branch": "Civil Engineering",
+    "subjects": [
+      "Structural Analysis",
+      "Concrete Design",
+      "Geotechnical Engineering",
+      "Transportation Engineering",
+      "Water Resources",
+      "Environmental Engineering",
+      "BIM and CAD",
+      "Project Management",
+      "Surveying",
+      "Construction Management"
+    ],
+    "software_tools": [
+      "AutoCAD",
+      "STAAD Pro",
+      "SAP2000",
+      "ETABS",
+      "Revit",
+      "Civil 3D",
+      "QGIS",
+      "Python",
+      "Excel",
+      "Primavera"
+    ],
+    "hardware_requirements": {
+      "cpu_intensity": "medium",
+      "gpu_intensity": "medium",
+      "ram_gb": 8,
+      "storage_gb": 256
+    },
+    "workload_summary": "Structural analysis, BIM modeling, GIS analysis"
+  },
+  {
+    "id": "iit-kharagpur-electronics",
+    "university": "IIT Kharagpur",
+    "branch": "Electronics and Electrical Communication Engineering",
+    "subjects": [
+      "Analog Electronics",
+      "Digital Electronics",
+      "Microwave Engineering",
+      "Communication Systems",
+      "Signal Processing",
+      "Antenna Design",
+      "VLSI",
+      "Embedded Systems",
+      "RF Design",
+      "Optical Communications"
+    ],
+    "software_tools": [
+      "MATLAB",
+      "Simulink",
+      "Cadence",
+      "ADS (Advanced Design System)",
+      "Verilog",
+      "VHDL",
+      "Python",
+      "Xilinx",
+      "Altium Designer",
+      "HFSS"
+    ],
+    "hardware_requirements": {
+      "cpu_intensity": "medium",
+      "gpu_intensity": "low",
+      "ram_gb": 8,
+      "storage_gb": 256
+    },
+    "workload_summary": "Circuit design, RF simulations, VLSI projects"
+  }
+]
